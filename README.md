@@ -123,8 +123,7 @@ docs/    API.md  DEPLOY.md  GIT_GUIDE.md  VIVA.md  screenshots/
 ```
 
 ## AI disclosure
-I used Claude (Anthropic) as a coding assistant to help scaffold and write this assignment, and to generate the test suites and the documentation drafts. I ran the app, read the code, and can explain every part of it, including making a live change. _(Edit this paragraph so it matches what you actually did.)_
-
+I used Claude (Anthropic) as a coding assistant to help scaffold and write this assignment, and to generate the test suites and the documentation drafts. I ran the app, read the code, and can explain every part of it, including making a live change.
 ## Known limits
-- Deployed link: _<paste your Render URL here, or delete this line if you demo locally>_.
+- Deployed link: _
 - No password reset or email verification (out of scope).
